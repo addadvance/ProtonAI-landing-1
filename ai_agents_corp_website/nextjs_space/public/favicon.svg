@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00ffff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#a000ff;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" fill="#0a0a0a"/>
+  <path d="M128 40 L180 70 L180 130 L128 160 L76 130 L76 70 Z" fill="none" stroke="url(#grad1)" stroke-width="3"/>
+  <circle cx="100" cy="95" r="8" fill="#00ffff"/>
+  <circle cx="156" cy="95" r="8" fill="#a000ff"/>
+  <path d="M110 120 L128 130 L146 120" fill="none" stroke="url(#grad1)" stroke-width="3" stroke-linecap="round"/>
+  <line x1="128" y1="40" x2="128" y2="20" stroke="url(#grad1)" stroke-width="3"/>
+  <circle cx="128" cy="20" r="4" fill="#00ffff"/>
+  <line x1="90" y1="60" x2="75" y2="50" stroke="url(#grad1)" stroke-width="2"/>
+  <line x1="166" y1="60" x2="181" y2="50" stroke="url(#grad1)" stroke-width="2"/>
+  <path d="M100 80 L100 95 M100 87 L90 87" stroke="#00ffff" stroke-width="1.5" opacity="0.6"/>
+  <path d="M156 80 L156 95 M156 87 L166 87" stroke="#a000ff" stroke-width="1.5" opacity="0.6"/>
+  <line x1="128" y1="160" x2="128" y2="180" stroke="url(#grad1)" stroke-width="3"/>
+  <rect x="118" y="180" width="20" height="8" fill="url(#grad1)"/>
+  <path d="M85 110 L70 110 M77 105 L77 115" stroke="url(#grad1)" stroke-width="1.5" opacity="0.5"/>
+  <path d="M171 110 L186 110 M179 105 L179 115" stroke="url(#grad1)" stroke-width="1.5" opacity="0.5"/>
+</svg>
